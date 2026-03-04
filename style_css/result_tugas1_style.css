@@ -1,0 +1,140 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ff0000;
+    color: #333;
+}
+
+.anjay {
+    text-align: center;
+    background-color: #6f4e37;
+    color: #e6c8c8;
+    padding: 20px;
+    margin: 10px;
+    font-size: 2rem;
+    padding: 10px 20px;
+   font-family: 'Times New Roman', Times, serif;
+}
+
+#order-summary {
+    background-color: #fff;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#order-summary ul {
+    list-style: none;
+    padding: 0;
+}
+
+#order-summary li {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+    font-size: 1.1rem;
+}
+
+#order-summary li:last-child {
+    border-bottom: none;
+}
+
+#order-summary li strong {
+    color: #6f4e37;
+    font-weight: bold;
+}
+
+.button-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn-home {
+    display: inline-block;
+    background-color: #7c573d;
+    color: #ffffff;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    text-decoration: none;
+    margin: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-home:hover {
+    background-color: #5a3c2a;
+}
+
+.btn-back {
+    display: inline-block;
+    background-color: #7c573d;
+    color: #ffffff;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    text-decoration: none;
+    margin: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; 
+}
+
+.btn-another{
+    display: inline-block;
+    background-color: #7c573d;
+    color: #ffffff;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    text-decoration: none;
+    margin: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; 
+}
+
+.btn-another:hover {
+    background-color: #5a3c2a;
+}
+
+.btn-back:hover {
+    background-color: #5a3c2a;
+}
+
+@media (max-width: 600px) {
+    #order-summary {
+        padding: 20px;
+        margin: 20px;
+    }
+
+    .btn {
+        padding: 12px 20px;
+        font-size: 1rem;
+    }
+}
+
+header {
+    background-color: #6f4e37;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+.coffe-logo {
+    margin-bottom: 5px;
+}
+
+.h2-order {
+    font-family: 'Playpen Sans', cursive;
+}
+
+.text-order{
+    font-family: 'Playpen Sans', cursive;
+    font-size: 20px;
+    color: #6f4e37;
+}

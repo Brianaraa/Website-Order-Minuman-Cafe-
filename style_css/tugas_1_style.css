@@ -1,0 +1,140 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+}
+
+
+header {
+    background-color: #6f4e37;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 28px;
+    background-color: #5f3e3e;
+    
+
+}
+
+.order-form {
+    background-color: #fff;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.9);
+    width: 100%;
+    max-width: 1000px;
+    margin: 20px;
+
+}
+
+.order-form h2 {
+    margin-bottom: 20px;
+    color: #6f4e37;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 8px;
+}
+
+select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.radio-group, .checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.radio-group input, .checkbox-group input {
+    margin-right: 5px;
+}
+
+.submit-button {
+    background-color: #6f4e37;
+    color: #fff;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    width: 100%;
+}
+
+.submit-button:hover {
+    background-color: #5a3c2a;
+}
+
+.reset-button {
+    background-color: #6f4e37;
+    color: #fff;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    width: 100%;
+}
+
+.reset-button:hover {
+    background-color: #5a3c2a;
+}
+
+.svg-icon {
+    margin-inline: 2px;
+    margin-bottom: 1px;
+}
+
+h2 {
+    font-family: 'Playpen Sans', cursive;
+}
+
+.a-submit {
+    text-decoration: none;
+    color: #fff;
+}
+
+.radio-group, .checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;  
+    align-items: center;   
+    margin-top: 5px;  
+}
+
+.radio-group input[type="radio"], 
+.checkbox-group input[type="checkbox"] {
+    margin-right: 5px;  
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px; 
+}
+
+.coffe-logo {
+    margin-bottom: 5px;
+}
